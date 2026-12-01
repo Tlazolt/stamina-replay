@@ -33,7 +33,7 @@ jobs:
             nox: "3.11"
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v4
         with:
           python-version: ${{ matrix.python.setup }}
@@ -55,7 +55,7 @@ jobs:
     needs: tests
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v4
         with:
           # Use latest Python, so it understands all syntax.
@@ -97,7 +97,7 @@ jobs:
             nox: "3.11"
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v4
         with:
           python-version: ${{ matrix.python.setup }}
@@ -113,7 +113,7 @@ jobs:
       SETUPTOOLS_SCM_PRETEND_VERSION: ""
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # get correct version
       - uses: hynek/build-and-inspect-python-package@v1
@@ -126,7 +126,7 @@ jobs:
         os: [ubuntu-latest, windows-latest]
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v4
         with:
           python-version: ${{env.PYTHON_LATEST}}
