@@ -116,7 +116,7 @@ jobs:
       - uses: actions/checkout@v3
         with:
           fetch-depth: 0 # get correct version
-      - uses: hynek/build-and-inspect-python-package@v1
+      - uses: hynek/build-and-inspect-python-package@v2
 
   install-dev:
     name: Verify dev env
